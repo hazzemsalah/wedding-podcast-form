@@ -184,7 +184,7 @@
     var index = rows.children.length;
     var row = el('div', 'rep-row');
     var grid = el('div', 'row2');
-    if (def.even) grid.style.gridTemplateColumns = '1fr 1fr';
+    if (def.even) grid.className += ' even';
     def.fields.forEach(function (f) {
       var lab = el('label', 'f');
       var sp = el('span', 'f-label'); sp.dataset.t = f[1];
